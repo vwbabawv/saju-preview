@@ -36,7 +36,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="오늘의 사주">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
@@ -53,6 +53,49 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>
+    // 카톡 안 브라우저로 열리면 바깥 브라우저(크롬·사파리)로 다시 연다.
+    // 카톡 안에서는 홈 화면에 설치하거나 공유 창을 열 수 없기 때문.
+    (function () {
+      var ua = navigator.userAgent || '';
+      if (/KAKAOTALK/i.test(ua) && location.search.indexOf('ext=1') < 0) {
+        var url = location.href + (location.search ? '&' : '?') + 'ext=1';
+        location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(url);
+      }
+    })();
+
+    // 홈 화면 설치(PWA). 크롬이 주는 설치 요청을 잡아 두었다가 버튼을 누르면 띄운다.
+    window.sajuInstallPrompt = null;
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault();
+      window.sajuInstallPrompt = e;
+    });
+    window.addEventListener('appinstalled', function () {
+      window.sajuInstallPrompt = null;
+      window.sajuInstalled = true;
+    });
+    window.sajuCanPrompt = function () { return !!window.sajuInstallPrompt; };
+    window.sajuPrompt = function () {
+      var e = window.sajuInstallPrompt;
+      if (!e) return Promise.resolve('none');
+      e.prompt();
+      return e.userChoice.then(function (c) {
+        window.sajuInstallPrompt = null;
+        return c.outcome;
+      });
+    };
+    window.sajuStandalone = function () {
+      return window.matchMedia('(display-mode: standalone)').matches ||
+        window.navigator.standalone === true || window.sajuInstalled === true;
+    };
+    window.sajuPlatform = function () {
+      var ua = navigator.userAgent || '';
+      if (/KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(ua)) return 'inapp';
+      if (/iPhone|iPad|iPod/i.test(ua)) return 'ios';
+      if (/Android/i.test(ua)) return 'android';
+      return 'other';
+    };
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
