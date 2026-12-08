@@ -98903,7 +98903,7 @@ v0(a){return this.akH(a)},
 akH(a){var s=0,r=A.I(t.H),q
 var $async$v0=A.J(function(b,c){if(b===1)return A.F(c,r)
 for(;;)switch(s){case 0:s=3
-return A.w(A.a4B(a,4900),$async$v0)
+return A.w(A.a4B(a,2900),$async$v0)
 case 3:if(!c){s=1
 break}s=4
 return A.w(A.ML(),$async$v0)
@@ -98923,7 +98923,7 @@ p=A.a([q,B.aS,A.r(p,l,l,l,A.C().$5$color$fontSize$fontWeight$height$letterSpacin
 for(q=k.z,n=0;n<3;++n){m=B.TK[n]
 p.push(new A.aY(B.qT,A.bt(A.a([A.eP(B.rJ,q,l,18),B.og,new A.dZ(1,B.aQ,A.r(m,l,l,l,A.C().$5$color$fontSize$fontWeight$height$letterSpacing(r,14,B.h,l,l),l,l),l)],o),B.J,B.o,B.p,0),l))}p.push(B.c4)
 if(s)p.push(new A.ix("\ub2eb\uae30",new A.ask(a),l))
-else p.push(new A.ix(A.aLL(4900)+" \uacb0\uc81c\ud558\uace0 \uad11\uace0 \uc5c6\uc560\uae30",new A.asl(this,a),l))
+else p.push(new A.ix(A.aLL(2900)+" \uacb0\uc81c\ud558\uace0 \uad11\uace0 \uc5c6\uc560\uae30",new A.asl(this,a),l))
 p.push(B.aA)
 p.push(A.r("AI \uc0c1\ub2f4\uc5d0\uc11c \uc9c8\ubb38\uc744 \ub354 \ubc1b\uc73c\ub824\uace0 \ubcf4\ub294 \uad11\uace0\ub294 \uc6d0\ud560 \ub54c\ub9cc \ubcf4\ub294 \uac70\ub77c \uadf8\ub300\ub85c \uc788\uc5b4\uc694.",l,l,l,A.C().$5$color$fontSize$fontWeight$height$letterSpacing(k.w,12,B.h,1.3333333333333333,l),B.bu,l))
 return A.hn(!0,A.lB(A.bw(p,B.de,B.o,B.p),B.iN),!0)}}
