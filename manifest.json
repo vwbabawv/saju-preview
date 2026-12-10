@@ -1,6 +1,6 @@
 {
-    "name": "Saju Today",
-    "short_name": "Saju Today",
+    "name": "Today's Direction",
+    "short_name": "Today's Direction",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F5F1EA",
