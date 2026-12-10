@@ -1,11 +1,11 @@
 {
-    "name": "오늘의 사주",
-    "short_name": "오늘의 사주",
+    "name": "Saju Today",
+    "short_name": "Saju Today",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F5F1EA",
     "theme_color": "#F5F1EA",
-    "description": "내 사주로 보는 오늘 운세, 띠별 운세, 궁합",
+    "description": "Your daily fortune, zodiac signs and compatibility, read from your own saju",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
