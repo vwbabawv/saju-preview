@@ -112348,7 +112348,7 @@ l=7-o-m
 k=b4.Ek(A.as(r),A.an(r)).length
 if(q){m=$.m()
 j=J.a(m.a,b3)?"Checked in today!":"\uc624\ub298\uc758 \ucd9c\uc11d \uc644\ub8cc!"}else{m=$.m()
-j=J.a(m.a,b3)?"Not checked in yet":"\uc624\ub298 \ucd9c\uc11d \uc804\uc774\uc5d0\uc694"}if(p===0)i=J.a(m.a,b3)?"Start your streak today":"\uc624\ub298\ubd80\ud130 \uc5f0\uc18d \ucd9c\uc11d \uc2dc\uc791"
+j=J.a(m.a,b3)?"Not checked in yet":"\uc624\ub298 \ucd9c\uc11d \uc804\uc774\uc5d0\uc694"}if(p===0)i=J.a(m.a,b3)?"Start your streak today":"\uc624\ub298 \uccab \ub3c4\uc7a5\uc744 \ucc0d\uc5b4\uc694"
 else{h=""+p
 g=h+"\uc77c \uc5f0\uc18d \ucd9c\uc11d \uc911"
 h+="-day streak"
@@ -112366,7 +112366,7 @@ b=A.aE(999)
 a=s.cx
 b=A.aF(b2,A.h(j,b2,b2,b2,b2,A.p(a,b2,12,B.u),b2,b2,b2),B.l,b2,b2,new A.av(b2,b2,c,b,b2,b2,B.w),b2,b2,b2,B.to,b2,b2,b2)
 c=s.ax
-a0=A.ac(b2,b2,b2,A.h(i,b2,b2,b2,b2,A.bX(c,b2,26,B.u),B.Y,b2,b2),!1,b2,b2,!1,b2,!1,b2,b2,!0,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,B.o,b2)
+a0=A.ac(b2,b2,b2,A.h(i,b2,b2,b2,b2,A.bX(c,b2,24,B.u),B.Y,b2,b2),!1,b2,b2,!1,b2,!1,b2,b2,!0,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,B.o,b2)
 a1=A.h(f,b2,b2,b2,b2,A.p(a,1.5,13,B.h),B.Y,b2,b2)
 a2=B.p.aW(0.08)
 a3=A.aE(12)
